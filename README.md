@@ -1,11 +1,28 @@
-<div align="center">
+# Carl Lawrence S. Poblacion — Personal Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A minimalist, responsive personal portfolio website built with React, TypeScript, Vite, Tailwind CSS, Motion, and Lucide Icons.
 
-  <h1>Built with AI Studio</h2>
+## Project Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `src/data/` — Editable content modules (`profile.ts`, `skills.ts`, `projects.ts`, `education.ts`, `certificates.ts`)
+- `src/sections/` — Individual page sections (`HeroSection`, `AboutSection`, `SkillsSection`, `ProjectsSection`, `EducationSection`, `CertificatesSection`, `ContactSection`)
+- `src/components/` — Reusable UI components (`Navbar`, `ProjectCard`, `ProjectModal`, `CertificateModal`, `CvNoticeModal`, `Footer`)
+- `src/hooks/` — Custom hooks (`useTheme`, `useCvDownload`)
+- `public/` — Static assets including `images/`, `certificates/`, and `resume.pdf`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Updating Your Content
 
-</div>
+1. **Profile & Bio**: Edit `src/data/profile.ts`.
+2. **Skills**: Add or update categories and items in `src/data/skills.ts`.
+3. **Projects**: Edit `src/data/projects.ts` and place project images in `public/images/`.
+4. **Education**: Update tertiary degree, dates, coursework, or achievements in `src/data/education.ts`.
+5. **Certificates**: Add certificate image files in `public/certificates/` and register them in `src/data/certificates.ts`.
+6. **Resume / CV**: Place your PDF resume at `public/resume.pdf`. The Download CV buttons automatically detect and download it once present.
+
+## Development & Build
+
+```bash
+npm install
+npm run dev
+npm run build
+```
